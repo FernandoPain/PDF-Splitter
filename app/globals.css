@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0c0c0f;
+  --foreground: #e8e6e3;
+  --muted: #8a8580;
+  --surface: #16161c;
+  --border: #2a292f;
+  --accent: #3b82f6;
+  --accent-muted: #2563eb;
+  --danger: #f87171;
+}
+
+body {
+  color: var(--foreground);
+  background: radial-gradient(1200px 600px at 50% -10%, #1a1a24 0%, var(--background) 55%);
+  min-height: 100vh;
+}
